@@ -2,6 +2,7 @@
   <img src="public/logo.png" alt="" width="88" />
   <h1>Download Shiori</h1>
   <p>Read books, manga, and comics offline.</p>
+  <p>The current version is free to download and use. A paid version is planned.</p>
   <h3><a href="https://shiori.vinayydv.me/#download">Choose your device and download Shiori →</a></h3>
   <p>Windows · macOS · Linux · Android</p>
 </div>
